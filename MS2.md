@@ -4,7 +4,7 @@ _**Luis Felipe Plazas - 202013155**_
 
 . Los Andes University's parking lots are limited, all potential users (specially students), have to make long lines and wait tens of minutes for being able to park inside the only parking lot that this institution has.
 
-. Many times students have difficulties in some classes, sometimes they don't understand the way of teaching of the professor, or due to other reasons the topics don't end up being clear. This is why a good idea to solve this problem could be an app in which students who already passed the class post their services as tutors of the topic or topics that they feel they know the most. 
+. Find Tutors: Many times students have difficulties in some classes, sometimes they don't understand the way of teaching of the professor, or due to other reasons the topics don't end up being clear. This is why a good idea to solve this problem could be an app in which students who already passed the class post their services as tutors of the topic or topics that they feel they know the most. 
 
 . Plan out your study time with the help of previous students experience with the workload of each class and the information provided in each course syllabus, to assure that you manage to complete each objective you set forth without last minute cramming.
 
@@ -24,6 +24,11 @@ advise you not to do it, since the following steps will be very difficult if you
 to do so.
 "You should provide evidence that each member of the team did at least one interview,
 and we should be able to verify it."
+
+
+As we are only two we decided to base our interviews of one topic each.
+
+a) Find Tutors:
 
 ## 3. [Max 2 points] You have to deliver an interview summary. 
 
