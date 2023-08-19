@@ -12,20 +12,6 @@ _**Luis Felipe Plazas - 202013155**_
 
 ## 2. [Max 2 points] You have to deliver the interview structure used for each interview.
 
-This structure should include at least all the questions made in the interviews and
-the purpose of each question (e.g., get to know the interviewee, get more details
-of the problem that the person is facing, etc.). Each team member must do an
-interview and use the techniques learned in class and described on C1.
-a. At least 6 interviews in total for the group of 6
-b. At least 4 interviews in total for the group of 4
-c. At least 3 interviews in total for the group of 3
-Note: You could execute all the interviews in the same problem. However, we
-advise you not to do it, since the following steps will be very difficult if you decide
-to do so.
-"You should provide evidence that each member of the team did at least one interview,
-and we should be able to verify it."
-
-
 As we are only two we decided to base our interviews of one topic each.
 
 a) Find Tutors:
@@ -37,11 +23,13 @@ There were 3 interviews made for this topic and all of them used the following s
 1. What is your name ,in which are you semester and  what's your major?
 2.In the semesters you have been studying have you ever needed a tutor for any course or topic?
 - if they answer yes, do questions , 2a and 2b.
+
 2a.How were you able to find that tutoring opportunity?
 2b.In your own words what is the hardest part of the process of looking for tutoring?
 
 3. Have you ever tutored other students?
 -if yes, 3a.
+
 3a.How were you able to sell your service?
 
 4. Would you be interesed in an easier and centralized way of looking for tutors or a way your services as one , like say in a mobile app?
