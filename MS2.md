@@ -30,6 +30,28 @@ As we are only two we decided to base our interviews of one topic each.
 
 a) Find Tutors:
 
+Because the theme of the interviews is about a solution to the possible difficulty if finding tutors for a topic or course or offering services as a tutor , the interviews of this topic were done to students of the university.
+
+There were 3 interviews made for this topic and all of them used the following structure:
+
+1. What is your name ,in which are you semester and  what's your major?
+2.In the semesters you have been studying have you ever needed a tutor for any course or topic?
+- if they answer yes, do questions , 2a and 2b.
+2a.How were you able to find that tutoring opportunity?
+2b.In your own words what is the hardest part of the process of looking for tutoring?
+
+3. Have you ever tutored other students?
+
+if yes, 3a.
+3a.How were you able to sell your service?
+
+4. Would you be interesed in an easier and centralized way of looking for tutors or a way your services as one , like say in a mobile app?
+
+if yes ,and responded  yes in 2 do 4a, and responded yes in 3 then do 4b.
+
+4a. As someone that has gone through the process of looking for tutorships ,¿ what functions would you like to see in the app?
+4b. As someone that has sold their services as a tutor , ¿What functions ,¿ what functions would you like to see in the app?
+
 ## 3. [Max 2 points] You have to deliver an interview summary. 
 
 This summary should be single audio that contains the most relevant audio segments of each interview. This
