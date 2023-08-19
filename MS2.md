@@ -1,6 +1,6 @@
 _**Luis Felipe Plazas - 202013155**_
 
-# 1. **PROBLEMS CHOSEN:**
+##  1. **PROBLEMS CHOSEN:**
 
 . Los Andes University's parking lots are limited, all potential users (specially students), have to make long lines and wait tens of minutes for being able to park inside the only parking lot that this institution has.
 
