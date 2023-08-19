@@ -1,6 +1,13 @@
 Welcome to the ISIS3510_202302_Team14 wiki!
-1. [Max 0 points] You have to list the 4 problems that you selected, in O1, in the wiki.
-If you do not deliver this, your deliverable will not be graded.
+1. **PROBLEMS CHOSEN:**
+. Los Andes University's parking lots are limited, all potential users (specially students), have to make long lines and wait tens of minutes for being able to park inside the only parking lot that this institution has.
+
+. Many times students have difficulties in some classes, sometimes they don't understand the way of teaching of the professor, or due to other reasons the topics don't end up being clear. This is why a good idea to solve this problem could be an app in which students who already passed the class post their services as tutors of the topic or topics that they feel they know the most. 
+
+. Plan out your study time with the help of previous students experience with the workload of each class and the information provided in each course syllabus, to assure that you manage to complete each objective you set forth without last minute cramming.
+
+. We have a fantastic sports center on campus, but I often struggle to find others to play sports like volleyball or tennis with. This can be due to a variety of reasons, such as my friends not having the same availability as I do or simply not being interested in those sports.
+
 2. [Max 2 points] You have to deliver the interview structure used for each interview.
 This structure should include at least all the questions made in the interviews and
 the purpose of each question (e.g., get to know the interviewee, get more details
