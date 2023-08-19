@@ -41,13 +41,11 @@ There were 3 interviews made for this topic and all of them used the following s
 2b.In your own words what is the hardest part of the process of looking for tutoring?
 
 3. Have you ever tutored other students?
-
-if yes, 3a.
+-if yes, 3a.
 3a.How were you able to sell your service?
 
 4. Would you be interesed in an easier and centralized way of looking for tutors or a way your services as one , like say in a mobile app?
-
-if yes ,and responded  yes in 2 do 4a, and responded yes in 3 then do 4b.
+-if yes ,and responded  yes in 2 do 4a, and responded yes in 3 then do 4b.
 
 4a. As someone that has gone through the process of looking for tutorships ,¿ what functions would you like to see in the app?
 4b. As someone that has sold their services as a tutor , ¿What functions ,¿ what functions would you like to see in the app?
