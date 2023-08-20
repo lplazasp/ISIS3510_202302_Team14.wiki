@@ -898,8 +898,5 @@ the mentioned solutions.
 "The solutions should be based on the situations, journey maps, and interviews detailed
 on the delivered report."
 
-## 7. [Max 1 points] Build one video of the solution prototype (blueprint) and describe it
-based on the brainstorming.
- Everyone must contribute to this process
-"You should provide evidence that all the team's members contributed, and we should
-be able to verify it."
+## 7. Video of the solution prototype 
+https://youtu.be/HqwzWHTRVD4
