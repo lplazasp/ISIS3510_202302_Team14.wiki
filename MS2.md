@@ -89,7 +89,6 @@ summary should be at a max 5 minutes long. In addition, for each interview, an
 audio file/complete transcript is linked in the wiki (these audio files do not have
 length restrictions.).
 
-a)Find Tutor:
 
 Summary of interviews:
 
