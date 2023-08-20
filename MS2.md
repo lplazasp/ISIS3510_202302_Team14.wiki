@@ -891,12 +891,9 @@ Interview 4 | The student wants people whoplay football so that he can play his 
 "You should include images, photos, sketches. The journey maps reflect the data
 collected on the interviews."
 
-## 6. [Max 1 points] Describe the performed brainstorming process (C2) and the
-solution(s) that came from it.
- Please, detail the procedure followed in order to derive
-the mentioned solutions.
-"The solutions should be based on the situations, journey maps, and interviews detailed
-on the delivered report."
+## 6.  brainstorming process (C2) and the solution(s) that came from it.
+ 
+As our grou consist of only 2 people , we worked with another group in the class for the brainstorming session , we took the ideas we had selected in O1 and based in the idea of a iteractive map for the university , we decided that a lot of the other ideas like the course workload manager , the student trade network , the event agenda , and other could be inserted in a single interactive app made for the students, like a bloque neon but for daily uses , for things that would be convient for students , things that exist but arent available in convient or centraalized ways.
 
 ## 7. Video of the solution prototype 
 https://youtu.be/HqwzWHTRVD4
