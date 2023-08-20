@@ -82,7 +82,7 @@ Closing
 2. (Ask for examples, and ask about things that answer)
 3. Say thank you and close the interview
 
-## 3. [Max 2 points] Interview summary. 
+## 3. Interview summary. 
 
 The following texts ontaint hyperlinks:
 
@@ -92,11 +92,8 @@ The following texts ontaint hyperlinks:
 [Forder containing individual interviews.](https://uniandes-my.sharepoint.com/:f:/g/personal/jm_riveral_uniandes_edu_co/EgJS0ttwUqxKrAQkVENAbZoBWnAKGBgnz7ys4adxkC7eXQ?e=GiJTuC)
 
 
-## 4. [Max 2 points] You have to identify 4 complete situations for each interview. You
-should guide yourself in this process by the guidelines detailed on O1, which refer
-to: "What", "How", "Why" methodology.
+## 4. "What", "How", "Why" methodology.
 
-a)Find Tutor:
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
