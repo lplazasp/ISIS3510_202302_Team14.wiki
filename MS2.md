@@ -887,8 +887,12 @@ Interview 3 | The student wants tutor other students on a subject for the | Beca
 </html>
 
 
-## 5. [Max 2 points] You should deliver at least 2 Journey maps following the
-observational methodologies described on O1.
+## 5. JOURNEY MAPS
+
+### a) Journey map Tutors
+
+
+### b) Journey map Sports
 
 "You should include images, photos, sketches. The journey maps reflect the data
 collected on the interviews."
