@@ -47,6 +47,14 @@ This summary should be single audio that contains the most relevant audio segmen
 summary should be at a max 5 minutes long. In addition, for each interview, an
 audio file/complete transcript is linked in the wiki (these audio files do not have
 length restrictions.).
+
+a)Find Tutor:
+
+Summary of interviews:
+
+[Forder containing individual interviews.](https://uniandes-my.sharepoint.com/:f:/g/personal/jm_riveral_uniandes_edu_co/EgJS0ttwUqxKrAQkVENAbZoBWnAKGBgnz7ys4adxkC7eXQ?e=GiJTuC)
+
+
 ## 4. [Max 2 points] You have to identify 4 complete situations for each interview. You
 should guide yourself in this process by the guidelines detailed on O1, which refer
 to: "What", "How", "Why" methodology.
