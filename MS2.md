@@ -893,7 +893,12 @@ collected on the interviews."
 
 ## 6.  brainstorming process (C2) and the solution(s) that came from it.
  
-As our grou consist of only 2 people , we worked with another group in the class for the brainstorming session , we took the ideas we had selected in O1 and based in the idea of a iteractive map for the university , we decided that a lot of the other ideas like the course workload manager , the student trade network , the event agenda , and other could be inserted in a single interactive app made for the students, like a bloque neon but for daily uses , for things that would be convient for students , things that exist but arent available in convient or centraalized ways.
+As our group consists of only 2 people , we worked with another group in the class for the brainstorming session , we took the ideas we had selected in O1 and based in the idea of a iteractive map for the university , we decided that a lot of the other ideas like the course workload manager , the student trade network , the event agenda , and other could be inserted in a single interactive app made for the students, like a bloque neon but for daily uses , for things that would be convient for students , things that exist but arent available in convient or centraalized ways.
+
+we exactly dont have they records of the ideas we stablished , the other group have them nd they didnt gave us the records.
 
 ## 7. Video of the solution prototype 
 https://youtu.be/HqwzWHTRVD4
+
+The evidence of our work is the prototype made in FIGMA:
+https://www.figma.com/file/yAlp8I0GeopqMOTcOjS1sb/prototype?type=whiteboard&node-id=0%3A1&t=t4CRPqCqdKI4LhgI-1
