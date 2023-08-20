@@ -41,6 +41,47 @@ There were 3 interviews made for this topic and all of them used the following s
 4a. As someone that has gone through the process of looking for tutorships ,¿ what functions would you like to see in the app?
 4b. As someone that has sold their services as a tutor , ¿What functions ,¿ what functions would you like to see in the app?
 
+### Find people to play sports
+
+
+Introduction:
+
+• Presentation of the interviewer
+• Purpose of the interview
+
+1. Do you give me permission to record the interview? – Request consent for recording
+2. What is your name? - Meet the guest
+3. What career are you studying? - Meet the guest
+4. What semester are you currently studying? - Meet the guest
+
+
+
+Know the relationship of the guest with the problem:
+
+1. Do you practice any sport? – Closed question to meet the guest
+2. (If the answer was positive) What sport do you play? – To follow the thread of the conversation
+3. How long have you been practicing it? Where did it start? Are you passionate about it and why? (Here are questions related to the previous answers, you can build trust with the guest by asking questions about their tastes)
+4. How often do you practice that sport? In what places? Do you feel comfortable in the places where you practice it?– Find out if you have ever played sports at university.
+
+Problematic
+
+1. Have you ever tried to play sports in college? Because? – In case you didn't mention the university
+2. Do you have a group to be able to practice sports at the university? – Here the main problem begins to be outlined, and if the guest has the same problem
+3. How do you feel about it? – Open question to know the feelings of the guest
+4. Would it be easy for you to practice your sport with people you just met? Because? – Find out the guest's opinion about people they don't know and practice the same sport as the guest
+5. (Here you can follow probing type questions, to follow the thread of the conversation)
+6. Do you feel that the other students at the university who play a sport are experiencing the same thing as you? – Open question to find out the opinion of the guest on the problem
+7. Have you never had WhatsApp or Facebook groups where people indicate times to meet and practice a sport? – Ask about alternative solutions
+8. Do you think these groups work? – Question to follow the thread of alternative solutions
+9. Talk about alternative solutions to similar problems: online games, discord, reading and study groups, etc.
+10. Do you think a similar platform would work to unite people to play sports? Because? – Introduce the solution and get the opinion of the guest.
+11. Would you use this platform? Does it seem like something that will generate interest for people?- Delve into a relevant solution
+
+Closing
+1. What aspects of a solution like this would you like to change? What would you add?
+2. (Ask for examples, and ask about things that answer)
+3. Say thank you and close the interview
+
 ## 3. [Max 2 points] You have to deliver an interview summary. 
 
 This summary should be single audio that contains the most relevant audio segments of each interview. This
