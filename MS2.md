@@ -82,15 +82,12 @@ Closing
 2. (Ask for examples, and ask about things that answer)
 3. Say thank you and close the interview
 
-## 3. [Max 2 points] You have to deliver an interview summary. 
+## 3. [Max 2 points] Interview summary. 
 
-This summary should be single audio that contains the most relevant audio segments of each interview. This
-summary should be at a max 5 minutes long. In addition, for each interview, an
-audio file/complete transcript is linked in the wiki (these audio files do not have
-length restrictions.).
+The following texts ontaint hyperlinks:
 
+[Summary of interviews](https://uniandes-my.sharepoint.com/:v:/g/personal/jm_riveral_uniandes_edu_co/Efg2gC5LPYpEv-vzvKEaKSwBaSh2hEm3iAoXbpd2q-zOJw?e=cdPuPe)
 
-Summary of interviews:
 
 [Forder containing individual interviews.](https://uniandes-my.sharepoint.com/:f:/g/personal/jm_riveral_uniandes_edu_co/EgJS0ttwUqxKrAQkVENAbZoBWnAKGBgnz7ys4adxkC7eXQ?e=GiJTuC)
 
