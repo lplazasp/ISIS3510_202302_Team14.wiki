@@ -874,6 +874,7 @@ Situation | What? | Why? | How?
 Interview 1 | The student is looking for tutoring in a subject | Because the student wants/needs help with a subject and a tutor   could be a great help. | The students ask to their colleagues, ask in the social media   pages related to the university, look though offers in the street, ... etc.
 Interview 2 | The student wants tutor other students on a subject for a price. | Because the student knows the subject, wants to help others in it   and want remuneration. | They look for publications in social media pages requesting tutoring,   they ask for help to their friends to spread the word that they are doing tutorships,   etc.
 Interview 3 | The student wants tutor other students on a subject for the | Because the student knows the subject, wants to help others in it   and want remuneration. | People they know ask for their help.
+Interview 4 | The student wants people whoplay football so that he can play his sports at the university | Because he does not have friends to play it, and he wants to have fun | Through a platform where he can arrange meetings with other people that play football
 
 
 
