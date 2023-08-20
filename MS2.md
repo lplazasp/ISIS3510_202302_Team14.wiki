@@ -890,6 +890,9 @@ Interview 4 | The student wants people whoplay football so that he can play his 
 
 ### b) Journey map Sports
 
+![image](https://github.com/lplazasp/ISIS3510_202302_Team14/assets/69768847/c03df4bb-4193-4445-a137-e2a7ec61df13)
+
+
 "You should include images, photos, sketches. The journey maps reflect the data
 collected on the interviews."
 
