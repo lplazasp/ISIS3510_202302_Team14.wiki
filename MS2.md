@@ -10,11 +10,11 @@ _**Luis Felipe Plazas - 202013155**_
 
 . We have a fantastic sports center on campus, but I often struggle to find others to play sports like volleyball or tennis with. This can be due to a variety of reasons, such as my friends not having the same availability as I do or simply not being interested in those sports.
 
-## 2. [Max 2 points] You have to deliver the interview structure used for each interview.
+## 2. INTERVIEW STRUCTURE
 
 As we are only two we decided to base our interviews of one topic each.
 
-a) Find Tutors:
+### a) Find Tutors:
 
 Because the theme of the interviews is about a solution to the possible difficulty if finding tutors for a topic or course or offering services as a tutor , the interviews of this topic were done to students of the university.
 
@@ -41,7 +41,7 @@ There were 3 interviews made for this topic and all of them used the following s
 4a. As someone that has gone through the process of looking for tutorships ,¿ what functions would you like to see in the app?
 4b. As someone that has sold their services as a tutor , ¿What functions ,¿ what functions would you like to see in the app?
 
-### Find people to play sports
+### b) Find people to play sports
 
 
 Introduction:
