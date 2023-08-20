@@ -84,7 +84,7 @@ Closing
 
 ## 3. Interview summary. 
 
-The following texts ontaint hyperlinks:
+The following texts containt hyperlinks:
 
 [Summary of interviews](https://uniandes-my.sharepoint.com/:v:/g/personal/jm_riveral_uniandes_edu_co/Efg2gC5LPYpEv-vzvKEaKSwBaSh2hEm3iAoXbpd2q-zOJw?e=cdPuPe)
 
