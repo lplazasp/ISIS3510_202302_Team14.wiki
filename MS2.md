@@ -886,6 +886,7 @@ Interview 4 | The student wants people whoplay football so that he can play his 
 
 ### a) Journey map Tutors
 
+![imagen](https://github.com/lplazasp/ISIS3510_202302_Team14/assets/60269766/38989f3b-95b4-4bfc-844b-6eee4f1a6e6a)
 
 ### b) Journey map Sports
 
